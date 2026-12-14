@@ -1,1 +1,19 @@
+version: '3.4'
 
+services:
+  admin:
+    restart: always
+    container_name: admin
+    image: admin
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+    networks:
+      - product_network
+    ports:
+      - 8080:8080
+volumes:
+  backup:
+
+networks:
+  product_network:

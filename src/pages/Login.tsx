@@ -23,7 +23,7 @@ const Login: FunctionComponent = () => {
   const [errors, setError] = useState<string>("");
   const handleLogin = async () => {
     if (data.username === "admin" && data.password === "0000") {
-      const url_dev = "http://localhost:8080/public/admin_login/admin";
+      const url_dev = "http://localhost:3001/public/admin_login/admin";
       await axios({
         method: "post",
         url: url_dev,

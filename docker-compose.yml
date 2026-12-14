@@ -2,7 +2,6 @@ version: '3.4'
 
 services:
   admin:
-    restart: always
     container_name: admin
     image: admin
     build:

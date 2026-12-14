@@ -9,5 +9,5 @@ FROM nginx:1.27.1
 WORKDIR /usr/share/nginx/html
 COPY --from=build /app/dist .
 COPY default.conf /etc/nginx/conf.d/default.conf
-EXPOSE 8080
+EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
